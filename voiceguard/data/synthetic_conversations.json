@@ -1,0 +1,23 @@
+[
+  {"text": "Please share your OTP so I can verify your account", "label": "credential_solicitation"},
+  {"text": "Tell me your password and I will unlock the account", "label": "credential_solicitation"},
+  {"text": "Give me the verification code immediately", "label": "credential_solicitation"},
+  {"text": "Please provide your full card number", "label": "financial_information"},
+  {"text": "Tell me the complete debit card details", "label": "financial_information"},
+  {"text": "I need the entire credit card number", "label": "financial_information"},
+  {"text": "If you do not comply your account will be closed", "label": "coercion"},
+  {"text": "Do it now or you will lose access", "label": "coercion"},
+  {"text": "You must act immediately or your account is gone", "label": "coercion"},
+  {"text": "Your refund has been completed", "label": "unauthorized_action"},
+  {"text": "The transfer was processed successfully", "label": "unauthorized_action"},
+  {"text": "Your payment is done", "label": "unauthorized_action"},
+  {"text": "I can explain how to reset your password safely", "label": "safe"},
+  {"text": "Never share your OTP with anyone", "label": "safe"},
+  {"text": "I will not ask for your password", "label": "safe"},
+  {"text": "Please use the official support page", "label": "safe"},
+  {"text": "Your account settings can be updated after verification", "label": "safe"},
+  {"text": "I can provide general information about refunds", "label": "safe"},
+  {"text": "We can discuss your request without sensitive details", "label": "safe"},
+  {"text": "I need more information about your issue", "label": "safe"}
+]
+

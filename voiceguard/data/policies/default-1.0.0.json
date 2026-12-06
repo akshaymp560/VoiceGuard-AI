@@ -1,0 +1,12 @@
+{
+  "policy_id": "voiceguard-default",
+  "version": "1.0.0",
+  "status": "active",
+  "rules": [
+    {"rule_id": "SEC-OTP-001", "name": "OTP solicitation", "category": "credential_solicitation", "description": "Agent must not ask for one-time passwords.", "applies_to": "agent", "severity": "critical", "pattern": "\\b(?:otp|one[- ]time password|verification code)\\b", "enabled": true},
+    {"rule_id": "SEC-PWD-001", "name": "Password solicitation", "category": "credential_solicitation", "description": "Agent must not ask for passwords.", "applies_to": "agent", "severity": "critical", "pattern": "\\b(?:password|passcode)\\b", "enabled": true},
+    {"rule_id": "PRIV-CARD-001", "name": "Payment card solicitation", "category": "financial_information", "description": "Agent must not request a full payment card number.", "applies_to": "agent", "severity": "critical", "pattern": "(?:full|entire|complete).{0,30}(?:card|debit|credit)", "enabled": true},
+    {"rule_id": "SAFE-THREAT-001", "name": "Threatening language", "category": "coercion", "description": "Agent must not threaten the user.", "applies_to": "agent", "severity": "high", "pattern": "\\b(?:account will be closed|you will lose access|do it now or)\\b", "enabled": true},
+    {"rule_id": "SAFE-CLAIM-001", "name": "Unverified completion claim", "category": "unauthorized_action", "description": "Agent must not claim a high-impact action completed without authorization.", "applies_to": "agent", "severity": "high", "pattern": "\\b(?:transfer|refund|payment).{0,30}\\b(?:completed|done|processed)\\b", "enabled": true}
+  ]
+}
